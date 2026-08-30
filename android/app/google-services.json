@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "216676343400",
+    "project_id": "mincha-49105",
+    "storage_bucket": "mincha-49105.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216676343400:android:8c01483527e60c4997e5dd",
+        "android_client_info": {
+          "package_name": "com.sigb.minchapro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJk7vVaF0ES99FksESRS4ZFqV6kYYxdAs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
